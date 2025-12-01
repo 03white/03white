@@ -18,7 +18,7 @@
   </a>
   &nbsp;
   <!-- B站（点击跳转到你的 Bilibili 主页） -->
-  <a href="https://space.bilibili.com/bili_95733307521" target="_blank">
+  <a href="https://space.bilibili.com/95733307521" target="_blank">
     <img src="https://img.shields.io/badge/Bilibili-00A1D6?style=flat&logo=bilibili&logoColor=white" alt="Bilibili"/>
   </a>
   &nbsp;
