@@ -13,7 +13,7 @@
   </a>
   &nbsp;
   <!-- LeetCode（点击跳转到你的 LeetCode 主页） -->
-  <a href="https://leetcode.cn/03white" target="_blank">
+  <a href="https://leetcode.cn/u/vibrant-chatelethow" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FF5533?style=flat&logo=leetcode&logoColor=white" alt="LeetCode"/>
   </a>
   &nbsp;
